@@ -69,7 +69,7 @@ The group is now assigned read-only access to Amazon S3.
 
 **Screenshot 3 – Attached IAM Policy**
 
-<img width="1895" height="946" alt="image" src="https://github.com/user-attachments/assets/843e3fa7-a277-45d2-b51e-35532220bfbf" />
+<img width="1612" height="700" alt="image" src="https://github.com/user-attachments/assets/65eb4727-d9bb-4ce5-9337-e68e8bc0db7c" />
 
 
 ---
@@ -177,7 +177,7 @@ Use your own AWS account ID for this experiment.
 
 **Screenshot 8 – AWS Account ID**
 
-<img width="1600" height="813" alt="image" src="https://github.com/user-attachments/assets/2042fa8f-75a6-4d69-be63-625b5f6ba6c7" />
+<img width="1900" height="1033" alt="image" src="https://github.com/user-attachments/assets/ec459558-0b14-455d-8ca8-d6d70ce6b2c3" />
 
 
 ### Step 9: Login as the IAM User
@@ -198,8 +198,7 @@ The AWS Management Console should open under the IAM user `student-158`.
 
 **Screenshot 9 – IAM User Login**
 
-<img width="1600" height="851" alt="image" src="https://github.com/user-attachments/assets/34ea6179-49f7-4150-a4b6-a4ab5b6ae54d" />
-
+<img width="1906" height="1052" alt="image" src="https://github.com/user-attachments/assets/9fea7f43-9bf6-4339-b8cc-c63415156db1" />
 
 ---
 
@@ -218,7 +217,7 @@ This confirms that the IAM policy provides S3 read access.
 
 **Screenshot 10 – S3 Bucket Access**
 
-<img width="1600" height="849" alt="image" src="https://github.com/user-attachments/assets/1211b1e6-43ad-40d2-a94b-17db126d3aab" />
+<img width="1916" height="990" alt="image" src="https://github.com/user-attachments/assets/4bf15684-d547-471d-b2f9-d0bf7b97b314" />
 
 
 ### Step 11: Verify Least-Privilege Access
@@ -242,7 +241,7 @@ For testing:
 
 **Screenshot 11 – Access Denied Verification**
 
-<img width="1600" height="847" alt="image" src="https://github.com/user-attachments/assets/ef4c6f99-12a4-4661-a755-6cbc49cb27f0" />
+<img width="1882" height="893" alt="image" src="https://github.com/user-attachments/assets/9bd0dda1-f0ba-4cbf-a7a0-ce46d759cf25" />
 
 
 ---
@@ -252,7 +251,7 @@ For testing:
 | Parameter | Configuration |
 |---|---|
 | IAM Group | cloudSecurity_2026 |
-| IAM User | student-158 |
+| IAM User | student-01 |
 | Attached Policy | AmazonS3ReadOnlyAccess |
 | Policy Attachment | Through IAM Group |
 | Console Access | Enabled |
